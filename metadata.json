@@ -1,0 +1,6 @@
+{
+  "name": "Flashcard Study",
+  "description": "Minimalist flashcard and spaced repetition study app with dark mode, multi-mode reviews, and AI deck generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
